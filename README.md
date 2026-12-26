@@ -1,23 +1,26 @@
 # Dubai Food Delivery Time Prediction
 
-## Overview
+This project predicts food delivery time in minutes using a cleaned and
+validated delivery dataset. It compares multiple regression models,
+performs cross-validation and hyperparameter tuning, and provides a
+Streamlit prediction interface.
 
-This project focuses on developing a machine learning regression model to predict food delivery times in Dubai. It uses delivery-related variables, including geographical area, delivery distance, traffic conditions, weather, order size and vehicle type, to estimate the time required to complete a delivery.
+## Streamlit app
 
-The primary objective is to develop a reliable predictive model while minimising Root Mean Squared Error (RMSE) and maintaining strong generalisation performance on unseen data.
+Run locally:
 
-## Project Objectives
+```powershell
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
 
-- Develop a machine learning model for food delivery time prediction.
-- Analyse the relationship between delivery conditions and completion times.
-- Evaluate and compare multiple regression algorithms.
-- Apply feature engineering to improve predictive performance.
-- Optimise model hyperparameters to minimise prediction error.
-- Evaluate model generalisation and identify potential overfitting.
+For Streamlit Community Cloud, use:
 
-## Dataset Description
+- Repository: `Ormrik/Delivery-Estimation-`
+- Main file path: `streamlit_app.py`
+- Python dependencies: `requirements.txt`
 
-The dataset contains delivery records with the following variables:
+## Dataset features
 
 | Feature | Description |
 |---|---|
@@ -31,80 +34,47 @@ The dataset contains delivery records with the following variables:
 | `vehicle_type` | Type of delivery vehicle |
 | `delivery_time_min` | Actual delivery duration in minutes |
 
-**Target Variable:** `delivery_time_min`
-
-This project is structured as a supervised machine learning regression problem.
-
 ## Methodology
 
-The project follows a structured machine learning workflow:
+The project includes exploratory analysis, duplicate and invalid-value
+handling, categorical normalization, missing-value imputation, one-hot
+encoding, model comparison, cross-validation, randomized hyperparameter
+tuning, feature-interaction testing and final held-out test evaluation.
 
-1. **Exploratory Data Analysis:** Examine dataset distributions, relationships, missing values, duplicates and potential outliers.
-2. **Data Preprocessing:** Clean the dataset, handle missing values and encode categorical variables.
-3. **Feature Engineering:** Investigate additional variables and feature interactions that may improve predictive performance.
-4. **Model Development:** Train and compare multiple regression algorithms.
-5. **Hyperparameter Optimisation:** Apply systematic parameter tuning and cross-validation.
-6. **Model Evaluation:** Evaluate predictive performance using an independent test dataset.
-7. **Model Deployment Preparation:** Save the selected model for future predictions.
+The identifier `order_id` is excluded because it has no genuine predictive
+value.
 
-## Machine Learning Algorithms
-
-The following algorithms are investigated:
+## Models evaluated
 
 - Linear Regression
 - Random Forest Regressor
 - Extra Trees Regressor
 - Gradient Boosting Regressor
 - HistGradientBoosting Regressor
-- XGBoost
-- CatBoost
+- XGBoost, when installed
+- CatBoost, when installed
 
-Models are compared to identify the most effective approach for this dataset.
+## Final model
 
-## Model Evaluation
+HistGradientBoosting was selected using the lowest optimised
+cross-validation RMSE.
 
-The primary evaluation metrics are:
+Held-out test results:
 
-| Metric | Description |
-|---|---|
-| RMSE | Measures prediction error while penalising larger errors. |
-| MAE | Measures the average absolute prediction error. |
-| R² | Measures the proportion of variance explained by the model. |
+| Metric | Result |
+|---|---:|
+| RMSE | 6.6376 minutes |
+| MAE | 4.6778 minutes |
+| R-squared | 0.6838 |
 
-**Primary optimisation objective:** Minimise RMSE while maintaining generalisation performance and avoiding overfitting.
+The held-out test metrics describe overall performance and should not be
+interpreted as a guarantee for every individual order.
 
-## Technologies and Libraries
+## Files
 
-| Technology | Application |
-|---|---|
-| Python | Core programming language |
-| Pandas | Data manipulation and analysis |
-| NumPy | Numerical computing |
-| Scikit-learn | Model development and evaluation |
-| XGBoost | Gradient boosting |
-| CatBoost | Gradient boosting with categorical feature support |
-| Matplotlib | Data visualisation |
-| Seaborn | Statistical visualisation |
-| Joblib | Model serialisation |
-
-## Project Status
-
-**Status:** In Development
-
-The project is currently focused on model development, performance comparison and optimisation. Final evaluation metrics and the selected model will be documented following experimentation.
-
-## Contributors
-
-**Ormrik — Sole Developer**
-
-Responsible for the complete development of the project, including:
-
-- Dataset analysis and preprocessing.
-- Feature engineering.
-- Machine learning implementation.
-- Model training and optimisation.
-- Performance evaluation and documentation.
-
-## Project Objective
-
-To investigate the application of machine learning techniques to real-world food delivery estimation and develop a predictive model that provides reliable delivery time estimates.
+- `streamlit_app.py`: Streamlit prediction interface
+- `train_delivery_models.py`: Data pipeline, model comparison and tuning
+- `final_evaluation.py`: Final test evaluation and prediction function
+- `best_delivery_time_model.joblib`: Saved trained model
+- `dubai_food_delivery_time.csv`: Source dataset
+- `requirements.txt`: Deployment dependencies
