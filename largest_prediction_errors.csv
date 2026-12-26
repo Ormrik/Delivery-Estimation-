@@ -1,0 +1,21 @@
+distance_km,items_in_order,area,food_type,time_of_day,traffic_level,weather,vehicle_type,actual,predicted,residual,absolute_error
+1.0,4.0,Business Bay,Salads,Afternoon,,Sandstorm,Motorbike,68,25.333193765382298,42.6668062346177,42.6668062346177
+3.8,1.0,Downtown Dubai,Fried chicken,Lunch,High,Clear,Bicycle,77,38.29470648766662,38.70529351233338,38.70529351233338
+,2.0,Jumeirah Village Circle,Fried chicken,Evening,Medium,Clear,Car,75,36.63825521009328,38.36174478990672,38.36174478990672
+1.6,3.0,Business Bay,Grills,Lunch,High,Clear,Motorbike,77,40.366490326885454,36.633509673114546,36.633509673114546
+,4.0,Al Barsha,Grills,Evening,High,Clear,Car,92,55.782630966484156,36.217369033515844,36.217369033515844
+2.8,3.0,Downtown Dubai,Salads,Lunch,Medium,Extreme heat,Motorbike,67,31.199477290425744,35.80052270957425,35.80052270957425
+4.4,4.0,Al Barsha,Desserts,Evening,Low,Clear,Motorbike,65,30.471048175726377,34.52895182427362,34.52895182427362
+0.8,1.0,Dubai Marina,Fried chicken,Evening,High,Clear,Bicycle,57,26.16301876811816,30.83698123188184,30.83698123188184
+5.5,3.0,Downtown Dubai,Pizza,Evening,High,Clear,Motorbike,78,47.31007543231188,30.689924567688116,30.689924567688116
+8.5,2.0,Dubai Marina,Sandwiches,Evening,High,Clear,Motorbike,75,44.85853742395744,30.141462576042557,30.141462576042557
+4.2,4.0,Jumeirah,Sandwiches,Evening,Low,Clear,Motorbike,60,30.730669340516865,29.269330659483135,29.269330659483135
+1.5,3.0,Business Bay,Salads,Evening,Medium,Clear,Motorbike,56,27.380724271064256,28.619275728935744,28.619275728935744
+1.9,4.0,Business Bay,Desserts,Evening,Medium,Clear,Motorbike,55,26.618929309198315,28.381070690801685,28.381070690801685
+8.7,3.0,Dubai Silicon Oasis,Grills,Lunch,Medium,Clear,Motorbike,81,53.012402884461935,27.987597115538065,27.987597115538065
+7.1,2.0,Dubai Marina,Salads,Late night,Low,Clear,Car,65,38.24008726713667,26.759912732863327,26.759912732863327
+10.0,3.0,Downtown Dubai,Sandwiches,Lunch,High,Clear,Motorbike,78,51.55803531050915,26.441964689490852,26.441964689490852
+3.0,4.0,Dubai Marina,Grills,Afternoon,High,Extreme heat,Motorbike,69,42.6778204477684,26.322179552231603,26.322179552231603
+5.7,3.0,Business Bay,Burgers,Evening,High,Sandstorm,Motorbike,70,44.32905992736533,25.67094007263467,25.67094007263467
+6.8,4.0,Jumeirah Village Circle,Salads,Late night,Low,Sandstorm,Motorbike,65,39.35587694295112,25.64412305704888,25.64412305704888
+5.2,6.0,Al Barsha,Fried chicken,Evening,High,Clear,Motorbike,69,43.8476823960854,25.152317603914597,25.152317603914597

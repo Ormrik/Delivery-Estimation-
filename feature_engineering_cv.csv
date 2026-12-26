@@ -1,0 +1,15 @@
+Model,Feature,Baseline CV RMSE,Candidate CV RMSE,Mean improvement,Folds improved,Retain
+Gradient Boosting,distance_per_item,6.775408,6.790556,-0.015148,1,False
+Gradient Boosting,traffic_weather,6.775408,6.765583,0.009826,4,False
+Gradient Boosting,distance_traffic,6.775408,6.776758,-0.001350,2,False
+Gradient Boosting,distance_vehicle,6.775408,6.774298,0.001110,2,False
+Gradient Boosting,time_traffic,6.775408,6.768217,0.007192,2,False
+Gradient Boosting,food_order_size,6.775408,6.783744,-0.008336,1,False
+Gradient Boosting,Forward-selected combination,6.775408,6.775408,0.000000,0,False
+HistGradientBoosting,distance_per_item,6.773671,6.788074,-0.014403,1,False
+HistGradientBoosting,traffic_weather,6.773671,6.774599,-0.000927,2,False
+HistGradientBoosting,distance_traffic,6.773671,6.777766,-0.004095,2,False
+HistGradientBoosting,distance_vehicle,6.773671,6.783630,-0.009959,2,False
+HistGradientBoosting,time_traffic,6.773671,6.784131,-0.010460,0,False
+HistGradientBoosting,food_order_size,6.773671,6.775770,-0.002099,2,False
+HistGradientBoosting,Forward-selected combination,6.773671,6.773671,0.000000,0,False

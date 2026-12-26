@@ -1,0 +1,15 @@
+Group type,Group,Rows,RMSE,MAE
+traffic_level,Missing,63,9.0693,6.1590
+traffic_level,High,675,6.9693,4.8184
+traffic_level,Medium,695,6.4252,4.6638
+traffic_level,Low,513,6.0980,4.3299
+vehicle_type,Bicycle,144,7.5238,5.2574
+vehicle_type,Car,339,6.9314,4.9610
+vehicle_type,Motorbike,1422,6.5072,4.5708
+vehicle_type,Motorcycle,41,5.1408,4.0118
+weather,Sandstorm,73,8.4753,5.5190
+weather,Rain,53,6.7133,4.8404
+weather,Missing,69,6.6510,5.1544
+weather,Clear,1419,6.5973,4.6754
+weather,Extreme heat,322,6.3804,4.4165
+weather,Fog,10,4.2584,3.1522
